@@ -1,0 +1,128 @@
+<!-- Question:1
+<p>Create 'index.html' for a tuition class with a name you invent, using the full HTML boilerplate (DOCTYPE, html, head with a title, body), one h1 holding the class name and one paragraph of at least 30 words about the class. Hint: Add `<meta charset="UTF-8">` inside head, otherwise the ₹ sign may show as broken characters later. Constraint: The page must contain exactly one h1.</p>
+
+Question:2
+<p>Extend 'index.html' with an h2 headed 'Subjects' followed by an unordered list of five subjects, and an h2 headed 'How to Join' followed by an ordered list of four steps of at least three words each. Constraint: Use real list tags; do not fake a list with line breaks or dashes.</p>
+
+Question:3
+<p>Add an h2 headed 'Weekly Timetable' to 'index.html' followed by a table with a header row (Day, Time, Subject, Fee in ₹) and six data rows, using thead, tbody, th and td, where one row has a td that spans two columns using colspan. Hint: A cell with `colspan="2"` takes the space of two cells, so delete one td from that row or the columns will misalign. Constraint: Build the table with table tags only; do not line up text with spaces.</p>
+
+Question:4
+<p>Finish 'index.html' by adding your own image named 'class_photo.jpg' with alt text, one link to 'https://example.com' that opens in a new tab, and one link that jumps to the 'Weekly Timetable' heading. Then create a new public GitHub repository named 'tuition-class-site' and push the folder. Hint: `target="_blank"` opens a link in a new tab; a jump link needs `href="#timetable"` and `id="timetable"` on the heading. Constraint: Use a photo or drawing you made yourself, not one downloaded from a website.</p>
+
+Answer: -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuition Classes</title>
+</head>
+
+<body>
+
+    <h1>Tuition Classes</h1>
+
+    <p> Tuition Classes provides quality education for students.
+        Our experienced teachers help students understand every subject easily.
+        We focus on regular practice, doubt solving, and better academic performance.
+        Our classes provide a friendly learning environment at affordable fees.
+    </p>
+
+    <h2>Subjects</h2>
+
+    <ul>
+        <li>Mathematics</li>
+        <li>Science</li>
+        <li>English</li>
+        <li>Computer</li>
+        <li>Social Science</li>
+    </ul>
+
+    <h2>How to Join</h2>
+
+    <ol>
+        <li>Visit our tuition center.</li>
+        <li>Fill the admission form.</li>
+        <li>Choose your preferred subjects.</li>
+        <li>Pay the admission fees.</li>
+    </ol>
+
+    <h2 id="timetable">Weekly Timetable</h2>
+
+    <table border="1">
+
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th>Time</th>
+                <th>Subject</th>
+                <th>Fee in ₹</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Monday</td>
+                <td>4 PM - 5 PM</td>
+                <td>Mathematics</td>
+                <td>500</td>
+            </tr>
+
+            <tr>
+                <td>Tuesday</td>
+                <td>4 PM - 5 PM</td>
+                <td>Science</td>
+                <td>500</td>
+            </tr>
+
+            <tr>
+                <td>Wednesday</td>]
+                <td>4 PM - 5 PM</td>
+                <td>English</td>
+                <td>500</td>
+            </tr>
+
+            <tr>
+                <td>Thursday</td>
+                <td>4 PM - 5 PM</td>
+                <td>Computer</td>
+                <td>500</td>
+            </tr>
+
+            <tr>
+                <td>Friday</td>
+                <td>4 PM - 5 PM</td>
+                <td>Social Science</td>
+                <td>500</td>
+            </tr>
+
+            <tr>
+                <td>Saturday</td>
+                <td>4 PM - 6 PM</td>
+                <td>Revision</td>
+                <td>700</td>
+            </tr>
+        </tbody>
+
+    </table>
+
+    <br>
+
+    <img src="../my photo.jpeg" alt="Tuition Class Photo" width="300">
+
+    <br><br>
+
+    <a href="https://example.com" target="_blank">
+        Visit Example Website
+    </a>
+
+    <br><br>
+
+    <a href="Student Table.html">Go to Weekly Timetable</a>
+
+</body>
+
+</html>

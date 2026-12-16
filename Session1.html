@@ -1,0 +1,83 @@
+<!-- Question:1
+<p>Open example.com in your browser, press F12, and use the Elements panel to change the h1 text to the name of a tuition class you invent, rewrite the first paragraph as a sentence of at least 10 words, and change the page background colour. Save a screenshot named 'dom_edit.png' showing the edited page with DevTools open. Hint: Edits last only until you reload, so take the screenshot first; double-click text in the Elements panel to edit it. Constraint: Make all edits inside DevTools; do not download or copy the page.</p>
+
+Question:2
+<p>Create a text file named 'dom_tree.txt' that writes the DOM tree of example.com as indented tag names, starting at html and including head, body and every tag inside them, with two spaces for each level of nesting. Hint: In the Elements panel, click the small triangle beside an element to expand it and see its children. Constraint: Write each tag once for every time it appears on the page.</p>
+
+question:3
+<p>Create a Draw.io file named 'browser_flow.drawio' that draws, as at least five boxes joined by numbered arrows, how a browser turns the address you type into a painted page, including the HTML and CSS being received and the DOM being built. Hint: When Draw.io asks where to save, choose Device. Constraint: Label every arrow with what travels along it, such as a request or an HTML file.</p>
+
+Question:4
+<p>Finish by adding a second page named 'Front and Back' to 'browser_flow.drawio' that sorts ten parts of a tuition-class website into two boxes, Front-end and Back-end, then push 'dom_edit.png', 'dom_tree.txt' and 'browser_flow.drawio' to a new public GitHub repository named 'web-basics-lab'. Constraint: Put exactly five parts in each box, each written as a specific feature such as 'enquiry form' or 'student records'.</p>
+
+Answer::
+ -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Answer:1 -->
+     <h1>Question: 1</h1>
+    <img src="../WhatsApp Image 2026-12-12 at 1.33.18 PM.jpeg" alt="">
+
+    <!-- Answer:2 -->
+    <h2>Question 2 - DOM Tree</h2>
+    <pre>
+
+ 
+html
+  head
+    meta
+    title
+  body
+    h1
+    p
+    p
+    a
+
+
+
+    </pre>
+
+    <!-- Answer:3 -->
+    <h2>Question 3 - Browser Flow</h2>
+
+    <ol>
+        <li>User enters website URL in browser.</li>
+        <li>Browser sends a request to the server.</li>
+        <li>Server sends HTML and CSS files.</li>
+        <li>Browser reads HTML and builds the DOM.</li>
+        <li>Browser reads CSS and applies styles.</li>
+        <li>Browser paints and displays the webpage.</li>
+    </ol>
+
+    <!-- Answer:4 -->
+    <h2>Question 4 - Front-end and Back-end</h2>
+
+    <h3>Front-end</h3>
+    <ul>
+        <li>Home page design</li>
+        <li>Student registration form</li>
+        <li>Course details section</li>
+        <li>Enquiry form</li>
+        <li>Contact information page</li>
+    </ul>
+
+    <h3>Back-end</h3>
+    <ul>
+        <li>Student records management</li>
+        <li>Student login authentication</li>
+        <li>Fee payment processing</li>
+        <li>Enquiry data storage</li>
+        <li>Attendance records management</li>
+    </ul>
+
+</body>
+
+</html>

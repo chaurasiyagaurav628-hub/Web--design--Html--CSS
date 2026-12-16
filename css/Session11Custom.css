@@ -1,0 +1,30 @@
+:root {
+    --brand-color: #1b3e48;
+}
+
+/* Primary Button */
+.btn.btn-primary {
+    background-color: var(--brand-color);
+    border-color: var(--brand-color);
+}
+
+/* Card Border */
+.card {
+    border: 2px solid var(--brand-color);
+}
+
+/* Navbar Brand Font */
+.navbar .navbar-brand {
+    font-family: Georgia, serif;
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--brand-color);
+    color: white;
+}
+
+/* Active Navbar Link */
+.navbar-dark .navbar-nav .nav-link.active {
+    border-bottom: 2px solid var(--brand-color);
+}

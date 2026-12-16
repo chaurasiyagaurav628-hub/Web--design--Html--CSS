@@ -1,0 +1,58 @@
+
+/* Element Selectors */
+
+body {
+    background-color: rgb(255, 247, 237);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    background-color: #172554;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+h2 {
+    color: tomato;
+    margin-top: 25px;
+}
+
+p {
+    color: #334155;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Class Selector */
+
+.highlight {
+    background-color: #f4a261;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* ID Selector */
+
+#contact {
+    background-color: #2a9d8f;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Group Selector */
+
+h1, h2 {
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Descendant Selector */
+
+footer p {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

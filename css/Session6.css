@@ -1,0 +1,92 @@
+/* Basic Styling */
+
+body {
+    background-color: #fff7ed;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+header {
+    background-color: #172554;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    color: tomato;
+    text-align: center;
+}
+
+/* Question 1: Pass Cards */
+
+.pass {
+    width: 220px;
+    padding: 16px;
+    border: 2px solid #172554;
+    margin: 12px;
+    background-color: white;
+
+}
+
+/* Question 2: Inline Block */
+
+.pass {
+    display: inline-block;
+    box-sizing: border-box;
+    vertical-align: top;
+    border-radius: 5px;
+}
+
+/* Question 3: Fixed Register Button */
+
+main {
+    min-height: 1500px;
+}
+
+.register {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #172554;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Question 4: Popular Badge */
+
+.popular {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: tomato;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+/* Extra Styling */
+
+.price {
+    color: #e76f51;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    background-color: #172554;
+    color: white;
+    padding: 15px;
+}
+
+.passes {
+    text-align: center;
+ 
+}

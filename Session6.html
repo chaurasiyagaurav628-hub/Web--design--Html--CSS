@@ -1,0 +1,80 @@
+<!-- Question:1
+<p>Add an article to 'index.html' in your 'college-fest-page' folder holding three pass cards (Day Pass, Full Pass, VIP
+    Pass), each an element with class 'pass' containing an h3, a price in ₹ and one perk line, and style '.pass' in
+    'style.css' with a 220px width, 16px padding, a 2px solid border and a 12px margin. Hint: If you missed Session 5,
+    first build a plain 'index.html' with a header, main and footer and link an empty 'style.css'.</p>
+
+Question:2
+<p>Use the display property to put the three '.pass' cards side by side in one row with inline-block, and make each card
+    measure exactly 220px wide including padding and border. Hint: Hover a card in DevTools and read the box-model
+    diagram; `box-sizing: border-box` makes a width include padding and border. Constraint: Do not use Flexbox or float.
+</p>
+
+Question:3
+<p>Add a 'Register' link styled as a button, fixed to the bottom-right corner of the browser window, 20px from the
+    bottom and 20px from the right. Hint: To test it, give main a min-height of 1500px so the page scrolls; the button
+    must stay in place while you scroll. Constraint: Use position: fixed, not absolute or margins.</p>
+
+Question:4
+<p>Finish the cards by adding a 'Popular' badge in the top-right corner of the Full Pass card using position: absolute
+    inside a card set to position: relative, then commit and push to 'college-fest-page'. Hint: An absolute element is
+    placed relative to its nearest positioned ancestor, so without position: relative on the card the badge jumps to the
+    page corner. Constraint: Make the badge a span with its own class.</p>
+
+    Answer: -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechnoFest 2026 - Passes</title>
+    <link rel="stylesheet" href="../Web--design--Html--CSS/css/Session6.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>TechnoFest 2026</h1>
+        <p>Choose Your Fest Pass</p>
+    </header>
+
+    <main>
+
+        <h2>Our Passes</h2>
+
+        <article class="passes">
+
+            <div class="pass">
+                <h3>Day Pass</h3>
+                <p class="price">₹299</p>
+                <p>Access to all events for one day.</p>
+            </div>
+
+            <div class="pass popular">
+                <span class="badge">Popular</span>
+                <h3>Full Pass</h3>
+                <p class="price">₹799</p>
+                <p>Access to all events for three days.</p>
+            </div>
+
+            <div class="pass">
+                <h3>VIP Pass</h3>
+                <p class="price">₹1499</p>
+                <p>VIP seating and special entry.</p>
+            </div>
+
+        </article>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026 TechnoFest. All Rights Reserved.</p>
+    </footer>
+
+    <a href="#" class="register">Register</a>
+
+</body>
+
+</html>

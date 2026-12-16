@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile Card</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: lightgray;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: lavenderblush;
+            width: 500px;
+            padding: 25px;
+            border: 2px solid black;
+            border-radius: 14px;
+            box-shadow: 5px 5px 12px gray;
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .profile img {
+            width: 140px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .content {
+            flex: 1;
+        }
+
+        .content h1 {
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .content p {
+            text-align: justify;
+            line-height: 1.5;
+            font-size: 14px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .buttons a {
+            display: inline-block;
+            background-color: blue;
+            color: white;
+            text-decoration: none;
+            padding: 11px 18px;
+            border-radius: 6px;
+        }
+
+        .buttons a:hover {
+            background-color: darkblue;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <div class="profile">
+
+                <img src="../my photo.jpeg" alt="Profile Photo">
+
+                <div class="content">
+
+                    <h1>Gaurav Chaurasiya</h1>
+
+                    <p>
+                        To obtain an opportunity as a MERN Stack Developer
+                        where I can apply my knowledge of HTML, CSS,
+                        JavaScript, React.js, Node.js, and MongoDB to
+                        develop responsive and user-friendly web applications.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="buttons">
+
+                <a href="https://github.com/chaurasiyagaurav628-hub">
+                    Github
+                </a>
+
+                <a href="https://www.linkedin.com/in/gaurav-chaurasiya-271266409">
+                    Linkedin
+                </a>
+
+                <a href="https://www.facebook.com/login/?locale=hi_IN">
+                    Facebook
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

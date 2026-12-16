@@ -1,0 +1,8 @@
+.navbar-brand {
+  color: #ff6b35 !important;
+  font-weight: bold;
+}
+
+.navbar .nav-link.active {
+  border-bottom: 3px solid #ff6b35;
+}

@@ -1,0 +1,84 @@
+<!-- Question:1
+<p>Create 'index.html' for a college fest with a name you invent, with a header holding an h1, a main with three
+    articles titled Events, Guests and Contact (each an h2 and a paragraph of at least 20 words) and a footer. Use
+    inline style attributes only to give the header a dark background with white text and to centre the footer text.
+    Constraint: Do not use a style tag or a CSS file in this task.</p>
+
+Question:2
+<p>Move all styling into a style tag in the head of 'index.html' and remove the inline styles. Write element selectors
+    for body, h1, h2 and p, a class selector '.highlight' applied to two paragraphs, and an id selector '#contact'
+    applied to the Contact article. Hint: A class selector starts with a dot and an id selector with a hash; an id may
+    be used only once per page. Constraint: Use no inline style attributes.</p>
+
+Question:3
+<p>Move every rule from the style tag into an external file named 'style.css' linked in the head, and give the page a
+    five-colour fest palette, writing at least one colour as a hex code, one as rgb() and one as a colour name, plus a
+    font-family on body listing at least three fonts and ending in sans-serif. Hint: `
+    <link rel="stylesheet" href="style.css">` goes in head; browsers try the listed fonts from left to right.
+    Constraint: Use only fonts already on your laptop; do not use Google Fonts.
+</p>
+
+Question:4
+<p>Finish 'style.css' by adding a group selector that styles h1 and h2 together and a descendant selector that styles
+    paragraphs inside the footer, then create a new public GitHub repository named 'college-fest-page' and push the
+    folder. Hint: In the DevTools Styles pane, a struck-through rule means a more specific rule overrode it. Constraint:
+    Both new rules must visibly change the page.</p>
+
+    Answer:
+     -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechnoFest 2026</title>
+
+    <link rel="stylesheet" href="../Web--design--Html--CSS/css/Session5.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>TechnoFest 2026</h1>
+    </header>
+
+    <main>
+
+        <article>
+            <h2>Events</h2>
+            <p class="highlight">
+                TechnoFest offers exciting events including coding competitions,
+                dance performances, music shows and technical quizzes for all
+                college students.
+            </p>
+        </article>
+
+        <article>
+            <h2>Guests</h2>
+            <p class="highlight">
+                Our fest welcomes talented artists, experienced technology
+                professionals and special guests who will inspire students
+                with their knowledge and performances.
+            </p>
+        </article>
+
+        <article id="contact">
+            <h2>Contact</h2>
+            <p>
+                Students can contact the college fest organizing team through
+                email or visit the college office for registration and
+                event-related information.
+            </p>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026 TechnoFest. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>

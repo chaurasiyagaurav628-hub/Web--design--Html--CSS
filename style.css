@@ -1,0 +1,234 @@
+body {
+    background-color: lightgray;
+    font-family: Arial;
+
+}
+
+.login-container {
+    width: 300px;
+    padding: 25px;
+    margin: 100px auto;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: white;
+    text-align: center;
+}
+
+h1 {
+    color: blue;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+nav a {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 10px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: Arial;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+nav {
+    background-color: #007bff;
+    text-align: center;
+    padding: 15px;
+    margin: -8px;
+}
+
+th,
+tr,
+td {
+    border: 2px solid black;
+
+
+
+
+
+}
+
+
+table {
+
+    margin: auto;
+    margin-top: 8px;
+    width: 662px;
+    text-align: center;
+    background-color: lightsalmon;
+    border-collapse: collapse;
+
+}
+
+.vedio-container .a {
+    width: 200px;
+    height: 200px;
+    background-color: skyblue;
+    border: 2px solid black;
+}
+
+.vedio-container {
+    display: flex;
+    gap: 2px;
+    justify-content: center;
+    padding-top: 8px;
+}
+
+.gallery {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+/* Social Card */
+.social-card {
+    background-color: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.5s ease;
+}
+
+/* Hover Effect */
+.social-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Social Icons */
+.social-card i {
+    font-size: 50px;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+/* Card Heading */
+.social-card h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+/* Card Paragraph */
+.social-card p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Card Links */
+.social-card a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.social-card a:hover {
+    background-color: #667eea;
+}
+
+/* Individual Icon Colors */
+.instagram i {
+    color: #E1306C;
+}
+
+.facebook i {
+    color: #1877F2;
+}
+
+.youtube i {
+    color: #FF0000;
+}
+
+.linkedin i {
+    color: #0A66C2;
+}
+
+.twitter i {
+    color: #000000;
+}
+
+.github i {
+    color: #333333;
+}
+
+.pinterest i {
+    color: #E60023;
+}
+
+.whatsapp i {
+    color: #25D366;
+}
+
+.telegram i {
+    color: #0088CC;
+}
+
+/* FLEXBOX Footer */
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #222;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Tablet Responsive */
+@media (max-width: 900px) {
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 576px) {
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .social-card {
+        padding: 25px 15px;
+    }
+
+}

@@ -1,0 +1,208 @@
+
+/* Basic Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(255, 247, 237);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+
+main {
+    padding: 20px;
+}
+
+h2 {
+    color: tomato;
+    margin-top: 30px;
+}
+
+/* Header Flexbox */
+
+header {
+    background-color: #172554;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 16px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Pass Cards */
+
+.passes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.pass {
+    width: 220px;
+    padding: 16px;
+    border: 2px solid #172554;
+    margin: 12px;
+    border-radius: 12px;
+    background-color: white;
+    position: relative;
+}
+
+.price {
+    color: tomato;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: tomato;
+    color: white;
+    padding: 5px;
+    font-size: 12px;
+}
+
+/* Schedule Flexbox */
+
+.slots {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.slot {
+    flex: 1;
+    background-color: #2a9d8f;
+    padding: 15px;
+    color: white;
+    text-align: center;
+}
+
+.slot.first {
+    flex: 2;
+}
+
+/* Gallery Grid */
+
+.tiles {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 100px);
+    gap: 10px;
+}
+
+.tile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+.tile1 {
+    background-color: #172554;
+}
+
+.tile2 {
+    background-color: tomato;
+}
+
+.tile3 {
+    background-color: #2a9d8f;
+}
+
+.tile4 {
+    background-color: #f4a261;
+}
+
+.tile5 {
+    background-color: #334155;
+}
+
+/* Footer */
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Register Button */
+
+.register {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #172554;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Question 2: Tablet Responsive */
+
+@media (max-width: 768px) {
+
+    .passes {
+        flex-direction: column;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .tiles {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(4, 100px);
+    }
+
+}
+
+/* Question 3: Mobile Responsive */
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    .tiles {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(8, 100px);
+    }
+
+}
+
+/* Prevent Horizontal Overflow */
+
+img {
+    max-width: 100%;
+}

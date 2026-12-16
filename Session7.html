@@ -1,0 +1,129 @@
+<!-- Question:1
+<p>Wrap the three '.pass' cards in 'index.html' of 'college-fest-page' in an element with class 'passes' and lay them out with display: flex, flex-direction: row, justify-content: space-between and a gap of 16px, removing inline-block from '.pass'. Hint: If you missed Session 6, first build three plain '.pass' cards (a heading, a price in ₹ and a perk line each) inside a 'passes' wrapper. Constraint: Do not use float or inline-block.</p>
+
+Question:2
+<p>Add an article titled 'Day 1 Schedule' with four slot boxes (a time and an event name each, such as '10:00 Inauguration') laid out in a Flexbox row with align-items: center, where the first slot is twice as wide as the others using flex: 2 against flex: 1. Hint: flex: 2 and flex: 1 share the free space in a 2:1 ratio only when the slots have no fixed width. Constraint: Give the four slots different amounts of text so you can see align-items working.</p>
+
+Question:3
+<p>Add an article titled 'Event Gallery' with eight coloured tiles numbered 1 to 8, laid out with display: grid, grid-template-columns: repeat(4, 1fr), grid-template-rows: repeat(2, 100px) and a gap of 10px. Hint: repeat(4, 1fr) creates four columns that share the width equally. Constraint: Use only the five colours from your palette for the tile backgrounds.</p>
+
+Question:4
+<p>Finish the layout by making the header a flex container with the fest name on the left and the nav links on the right, vertically centred, then view it at full width, commit and push to 'college-fest-page'. Hint: Make the nav a flex container too, with a gap of 16px, to space its links evenly; remove the h1's default margin if the header looks uneven.</p>
+
+Answer: -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechnoFest 2026</title>
+    <link rel="stylesheet" href="./css/Session7.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>TechnoFest 2026</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Events</a>
+            <a href="#">Gallery</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Pass Cards -->
+
+        <h2>Our Passes</h2>
+
+        <article class="passes">
+
+            <div class="pass">
+                <h3>Day Pass</h3>
+                <p class="price">₹299</p>
+                <p>Access to all events for one day.</p>
+            </div>
+
+            <div class="pass popular">
+                <span class="badge">Popular</span>
+                <h3>Full Pass</h3>
+                <p class="price">₹799</p>
+                <p>Access to all events for three days.</p>
+            </div>
+
+            <div class="pass">
+                <h3>VIP Pass</h3>
+                <p class="price">₹1499</p>
+                <p>VIP seating and special entry.</p>
+            </div>
+
+        </article>
+
+        <!-- Day 1 Schedule -->
+
+        <article class="schedule">
+
+            <h2>Day 1 Schedule</h2>
+
+            <div class="slots">
+
+                <div class="slot first">
+                    <p>10:00</p>
+                    <h3>Inauguration Ceremony</h3>
+                </div>
+
+                <div class="slot">
+                    <p>11:00</p>
+                    <h3>Coding</h3>
+                </div>
+
+                <div class="slot">
+                    <p>12:00</p>
+                    <h3>Dance Performance</h3>
+                </div>
+
+                <div class="slot">
+                    <p>02:00</p>
+                    <h3>Music Show</h3>
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- Event Gallery -->
+
+        <article class="gallery">
+
+            <h2>Event Gallery</h2>
+
+            <div class="tiles">
+                <div class="tile tile1">1</div>
+                <div class="tile tile2">2</div>
+                <div class="tile tile3">3</div>
+                <div class="tile tile4">4</div>
+                <div class="tile tile5">5</div>
+                <div class="tile tile1">6</div>
+                <div class="tile tile2">7</div>
+                <div class="tile tile3">8</div>
+            </div>
+
+        </article>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026 TechnoFest. All Rights Reserved.</p>
+    </footer>
+
+    <a href="#" class="register">Register</a>
+
+</body>
+
+</html>

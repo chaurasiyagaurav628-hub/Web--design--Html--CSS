@@ -1,0 +1,131 @@
+<!-- Question:1
+<p>Add the viewport meta tag `<meta name="viewport" content="width=device-width, initial-scale=1">` to 'index.html' of 'college-fest-page', open the page in the DevTools device toolbar at 360px wide, and save a screenshot named 'before_responsive.png' of how it looks before any media queries. Hint: Press Ctrl+Shift+M in DevTools, choose Responsive and type the width. If you missed Session 7, first build a fest page with three pass cards in a flex row and an 8-tile grid.</p>
+
+Question:2
+<p>Add a media query for max-width: 768px in 'style.css' that stacks the pass cards in one column, stacks the header's title above its nav, and shows the gallery as 2 columns and 4 rows. Hint: A flex row stacks when you set flex-direction: column on its container. Constraint: Use max-width queries only, so the desktop styles stay as the base.</p>
+
+Question:3
+<p>Add a second media query for max-width: 480px that reduces the h1 to 28px, sets the main padding to 12px and shows the gallery as 1 column and 8 rows. Constraint: Put only the rules that change at this width inside the query; do not repeat the 768px rules.</p>
+
+Question:4
+<p>Finish by testing the page at 360px, 768px and 1200px in the DevTools device toolbar, fixing anything that makes a horizontal scrollbar appear, then save 'after_responsive.png' at 360px and push everything to 'college-fest-page'. Hint: A horizontal scrollbar means some element is wider than the screen; hover elements in the Elements panel to find it, and `max-width: 100%` stops images overflowing.</p>
+
+Answer: -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TechnoFest 2026</title>
+    <link rel="stylesheet" href="./css/Session8.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>TechnoFest 2026</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Events</a>
+            <a href="#">Gallery</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Pass Cards -->
+
+        <h2>Our Passes</h2>
+
+        <article class="passes">
+
+            <div class="pass">
+                <h3>Day Pass</h3>
+                <p class="price">₹299</p>
+                <p>Access to all events for one day.</p>
+            </div>
+
+            <div class="pass popular">
+                <span class="badge">Popular</span>
+                <h3>Full Pass</h3>
+                <p class="price">₹799</p>
+                <p>Access to all events for three days.</p>
+            </div>
+
+            <div class="pass">
+                <h3>VIP Pass</h3>
+                <p class="price">₹1499</p>
+                <p>VIP seating and special entry.</p>
+            </div>
+
+        </article>
+
+        <!-- Day 1 Schedule -->
+
+        <article class="schedule">
+
+            <h2>Day 1 Schedule</h2>
+
+            <div class="slots">
+
+                <div class="slot first">
+                    <p>10:00</p>
+                    <h3>Inauguration Ceremony</h3>
+                </div>
+
+                <div class="slot">
+                    <p>11:00</p>
+                    <h3>Coding</h3>
+                </div>
+
+                <div class="slot">
+                    <p>12:00</p>
+                    <h3>Dance Performance</h3>
+                </div>
+
+                <div class="slot">
+                    <p>02:00</p>
+                    <h3>Music Show</h3>
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- Event Gallery -->
+
+        <article class="gallery">
+
+            <h2>Event Gallery</h2>
+
+            <div class="tiles">
+                <div class="tile tile1">1</div>
+                <div class="tile tile2">2</div>
+                <div class="tile tile3">3</div>
+                <div class="tile tile4">4</div>
+                <div class="tile tile5">5</div>
+                <div class="tile tile1">6</div>
+                <div class="tile tile2">7</div>
+                <div class="tile tile3">8</div>
+            </div>
+
+        </article>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026 TechnoFest. All Rights Reserved.</p>
+    </footer>
+
+    <a href="#" class="register">Register</a>
+    <br><br><br>
+
+    <img src="./WhatsApp Image 2026-12-15 at 9.09.31 PM.jpeg" alt="">
+
+</body>
+</html>
+

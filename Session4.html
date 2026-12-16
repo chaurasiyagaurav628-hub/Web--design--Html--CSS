@@ -1,0 +1,88 @@
+<!-- Question:1
+<p>Rewrite the body of 'index.html' using header, nav, main, article and footer: the header holds your class name in an
+    h1, the nav links to 'index.html' and 'enquiry.html', main groups your existing content into at least two article
+    tags, and the footer shows the year and class name. Hint: If you missed an earlier session, first build a plain
+    'index.html' with a heading, one list and one table. Constraint: Use no div or span tags.</p>
+
+Question:2
+<p>Apply the same structure to 'enquiry.html': a header with the class name, a nav with the same two links, a main
+    holding the form inside one article, and a footer, so both pages share an identical frame. Constraint: The header,
+    nav and footer text must be identical on both pages.</p>
+
+Question:3
+<p>Create 'faculty.html' with a header, a nav, a main holding three article tags (one per teacher, each with a fictional
+    name, a subject and a two-sentence bio) and a footer, then add a 'Faculty' link to the nav of all three pages. Hint:
+    Put an h2 inside each article so every article has its own title.</p>
+
+Question:4
+<p>Finish by opening all three pages, clicking every nav link from each page, and checking in DevTools that each page
+    has exactly one header, one nav, one main and one footer. Ths en commit with the message 'Make site semantic' and push
+    to 'tuition-class-site'. Hint: In the Elements panel presCtrl+F and search for `<main` to count how many main tags
+        the page has.</p>
+
+ Answer:1 -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Future Tuition Classes</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Bright Future Tuition Classes</h1>
+    </header>
+
+    <nav>
+        <a href="./index.html">Home</a>
+        <a href="./enquiry.html">Enquiry</a>
+        <a href="./faculity.html">Faculty</a>
+    </nav>
+
+    <main>
+
+        <article>
+            <h2>Welcome to Our Tuition Classes</h2>
+            <p>We provide quality education to students.</p>
+
+            <h3>Our Subjects</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Node.js</li>
+            </ul>
+        </article>
+
+        <article>
+            <h2>Our Courses</h2>
+            <table border="1">
+                <tr>
+                    <th>Course</th>
+                    <th>Duration</th>
+                </tr>
+                <tr>
+                    <td>HTML</td>
+                    <td>1 Month</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>2 Months</td>
+                </tr>
+            </table>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>2026 Bright Future Tuition Classes</p>
+    </footer>
+
+</body>
+
+</html>
